@@ -35,7 +35,7 @@ public class ParsingRunner {
                }
                catch (Exception exx)
                {
-                   System.out.println("Вы ввели битый файл");
+                   System.out.println(exx.fillInStackTrace());
                }
             }
         }

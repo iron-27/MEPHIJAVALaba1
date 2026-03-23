@@ -41,6 +41,6 @@ public class Technique {
     @Override
     public String toString() {
         return "Name: " + name + ", Type: " + type +
-                ", Owner: " + owner + ", Damage: " + damage;
+                ", Owner: " + owner + ", Damage: " + damage + "\n\n";
     }
 }

@@ -19,4 +19,11 @@ public class Curse {
     public void setName(String name) {
         this.name = name;
     }
+
+    @Override
+    public String toString() {
+        return "--- Curse ---" +
+                "\n - Название: " + name +
+                "\n - threatLevel: " + threatLevel + "\n";
+    }
 }

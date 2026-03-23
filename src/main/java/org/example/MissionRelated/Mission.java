@@ -11,6 +11,15 @@ public class Mission {
     String location;
     String outcome;
     int damageCost;
+    String comment;
+
+    public String getComment() {
+        return comment;
+    }
+
+    public void setComment(String comment) {
+        this.comment = comment;
+    }
 
     Curse curse;
 
@@ -86,9 +95,20 @@ public class Mission {
     public String toString() {
         return "Mission ID: " + missionId + ", Date: " + date +
                 ", Location: " + location + ", Outcome: " + outcome +
-                ", Damage Cost: " + damageCost + "\n\n"
-                + sorcerers + "\n\n\n"
-                + techniques;
+                ", Damage Cost: " + damageCost + "\n\n" +
+                curse +
+
+                "\n--- Чернокнижники ---\n" +
+                sorcerers.toString()
+                        .replace("[", "")
+                        .replace("]", "")
+                        .replace(",", "\n") +
+
+                "\n--- Заклятия ---\n" +
+                techniques.toString()
+                .replace("[", "")
+                .replace("]", "")
+                .replace(",", "\n");
     }
 
 }
