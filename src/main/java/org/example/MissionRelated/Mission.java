@@ -1,10 +1,13 @@
-package org.example;
+package org.example.MissionRelated;
+
+import org.example.Technique;
 
 import java.util.ArrayList;
+import java.util.Date;
 
 public class Mission {
     String missionId;
-    String date;
+    Date date;
     String location;
     String outcome;
     int damageCost;
@@ -47,11 +50,11 @@ public class Mission {
         this.missionId = missionId;
     }
 
-    public String getDate() {
+    public Date getDate() {
         return date;
     }
 
-    public void setDate(String date) {
+    public void setDate(Date date) {
         this.date = date;
     }
 
