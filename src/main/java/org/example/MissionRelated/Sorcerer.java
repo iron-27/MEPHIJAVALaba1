@@ -22,6 +22,6 @@ public class Sorcerer {
 
     public String toString()
     {
-        return "name: " + name + "\n" + "rank: " + rank + "\n";
+        return " - name: " + name + "\n" + " - rank: " + rank + "\n";
     }
 }

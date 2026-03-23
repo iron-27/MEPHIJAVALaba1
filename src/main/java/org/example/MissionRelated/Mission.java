@@ -93,22 +93,32 @@ public class Mission {
 
     @Override
     public String toString() {
-        return "Mission ID: " + missionId + ", Date: " + date +
-                ", Location: " + location + ", Outcome: " + outcome +
-                ", Damage Cost: " + damageCost + "\n\n" +
-                curse +
+        StringBuilder sb = new StringBuilder();
 
-                "\n--- Чернокнижники ---\n" +
-                sorcerers.toString()
-                        .replace("[", "")
-                        .replace("]", "")
-                        .replace(",", "\n") +
+        sb.append("~~~ MISSION REPORT ~~~\n\n");
 
-                "\n--- Заклятия ---\n" +
-                techniques.toString()
+        sb.append("ID: ").append(missionId).append("\n");
+        sb.append("Date: ").append(date).append("\n");
+        sb.append("Location: ").append(location).append("\n");
+        sb.append("Outcome: ").append(outcome).append("\n");
+        sb.append("Damage Cost: ").append(damageCost).append("\n\n");
+
+        sb.append(curse).append("\n\n");
+
+        sb.append("--- Sorcerers ---\n");
+        sb.append(sorcerers.toString()
                 .replace("[", "")
                 .replace("]", "")
-                .replace(",", "\n");
-    }
+                .replace(", ", "\n"));
 
+        sb.append("\n\n--- Techniques ---\n");
+        sb.append(techniques.toString()
+                .replace("[", "")
+                .replace("]", "")
+                .replace(", ", "\n"));
+
+        sb.append(comment == null ? "" : comment);
+
+        return sb.toString();
+    }
 }
