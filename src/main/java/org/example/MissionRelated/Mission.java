@@ -117,7 +117,7 @@ public class Mission {
                 .replace("]", "")
                 .replace(", ", "\n"));
 
-        sb.append(comment == null ? "" : comment);
+        sb.append(comment == null ? "" : "\n" + comment);
 
         return sb.toString();
     }
