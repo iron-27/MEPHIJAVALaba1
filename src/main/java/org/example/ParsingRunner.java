@@ -35,7 +35,7 @@ public class ParsingRunner {
                }
                catch (Exception exx)
                {
-                   System.out.println(exx.fillInStackTrace());
+                   System.out.println("Вы ввели файл неверного формата");
                }
             }
         }
